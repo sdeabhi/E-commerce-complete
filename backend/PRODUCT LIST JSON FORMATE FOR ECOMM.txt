@@ -1,0 +1,351 @@
+PRODUCT LIST JSON FORMATE FOR ECOMMERCE                14/11/2024    11:51 PM
+
+
+[
+  {
+    "_id": "productId1",
+    "name": "T-shirt",
+    "description": "A comfortable cotton T-shirt",
+    "category": {
+      "_id": "categoryId1",
+      "name": "Clothing"
+    },
+    "brand": "BrandName",
+    "tags": ["cotton", "t-shirt", "summer"],
+    "images": ["image1.jpg", "image2.jpg"],
+    "price": 20,
+    "discountPrice": 15,
+    "isFeatured": true,
+    "isActive": true,
+    "seoTitle": "Best T-shirt Online",
+    "seoDescription": "Get the best cotton T-shirt at an affordable price.",
+    "createdAt": "2024-11-01T10:00:00Z",
+    "updatedAt": "2024-11-05T12:00:00Z",
+    "createdBy": {
+      "_id": "userId1",
+      "name": "Admin User",
+      "email": "admin@example.com"
+    },
+    "updatedBy": {
+      "_id": "userId2",
+      "name": "Admin User",
+      "email": "admin2@example.com"
+    },
+    "variants": [
+      {
+        "_id": "variantId1",
+        "variantName": "Color",
+        "variantValue": "Red",
+        "sku": "SKU12345",
+        "price": 20,
+        "discountPrice": 18,
+        "weight": 0.2,
+        "dimensions": { "length": 10, "width": 8, "height": 2 },
+        "images": ["red_tshirt.jpg"],
+        "isActive": true,
+        "quantity": 50,
+        "soldCount": 10,
+        "isAvailable": true,
+        "originalPrice": 20,
+        "discountPercentage": 10,
+        "saleStartDate": "2024-11-01T00:00:00Z",
+        "saleEndDate": "2024-11-30T23:59:59Z",
+        "attributes": [
+          {
+            "attribute": {
+              "_id": "attributeId1",
+              "name": "Color",
+              "values": ["Red", "Blue", "Green"]
+            },
+            "value": "Red"
+          }
+        ],
+        "createdAt": "2024-11-01T10:00:00Z",
+        "updatedAt": "2024-11-05T12:00:00Z"
+      },
+      {
+        "_id": "variantId2",
+        "variantName": "Size",
+        "variantValue": "M",
+        "sku": "SKU12346",
+        "price": 20,
+        "discountPrice": 18,
+        "weight": 0.2,
+        "dimensions": { "length": 10, "width": 8, "height": 2 },
+        "images": ["blue_tshirt.jpg"],
+        "isActive": true,
+        "quantity": 30,
+        "soldCount": 5,
+        "isAvailable": true,
+        "originalPrice": 20,
+        "discountPercentage": 10,
+        "saleStartDate": "2024-11-01T00:00:00Z",
+        "saleEndDate": "2024-11-30T23:59:59Z",
+        "attributes": [
+          {
+            "attribute": {
+              "_id": "attributeId2",
+              "name": "Size",
+              "values": ["S", "M", "L"]
+            },
+            "value": "M"
+          }
+        ],
+        "createdAt": "2024-11-01T10:00:00Z",
+        "updatedAt": "2024-11-05T12:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "productId2",
+    "name": "Sneakers",
+    "description": "Stylish running sneakers for everyday use",
+    "category": {
+      "_id": "categoryId2",
+      "name": "Footwear"
+    },
+    "brand": "ShoeBrand",
+    "tags": ["sneakers", "running", "sports"],
+    "images": ["sneaker1.jpg", "sneaker2.jpg"],
+    "price": 45,
+    "discountPrice": 40,
+    "isFeatured": false,
+    "isActive": true,
+    "seoTitle": "Comfortable Running Sneakers",
+    "seoDescription": "Buy comfortable running sneakers for daily use.",
+    "createdAt": "2024-11-02T10:00:00Z",
+    "updatedAt": "2024-11-06T12:00:00Z",
+    "createdBy": {
+      "_id": "userId3",
+      "name": "Manager User",
+      "email": "manager@example.com"
+    },
+    "updatedBy": {
+      "_id": "userId4",
+      "name": "Manager User",
+      "email": "manager2@example.com"
+    },
+    "variants": [
+      {
+        "_id": "variantId3",
+        "variantName": "Color",
+        "variantValue": "Black",
+        "sku": "SKU22345",
+        "price": 45,
+        "discountPrice": 40,
+        "weight": 0.5,
+        "dimensions": { "length": 10, "width": 6, "height": 3 },
+        "images": ["black_sneaker.jpg"],
+        "isActive": true,
+        "quantity": 60,
+        "soldCount": 12,
+        "isAvailable": true,
+        "originalPrice": 45,
+        "discountPercentage": 11,
+        "saleStartDate": "2024-11-02T00:00:00Z",
+        "saleEndDate": "2024-11-25T23:59:59Z",
+        "attributes": [
+          {
+            "attribute": {
+              "_id": "attributeId3",
+              "name": "Color",
+              "values": ["Black", "White", "Grey"]
+            },
+            "value": "Black"
+          }
+        ],
+        "createdAt": "2024-11-02T10:00:00Z",
+        "updatedAt": "2024-11-06T12:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "productId3",
+    "name": "Jeans",
+    "description": "Slim-fit denim jeans for a stylish look",
+    "category": {
+      "_id": "categoryId1",
+      "name": "Clothing"
+    },
+    "brand": "DenimBrand",
+    "tags": ["jeans", "denim", "slim-fit"],
+    "images": ["jeans1.jpg", "jeans2.jpg"],
+    "price": 35,
+    "discountPrice": 30,
+    "isFeatured": false,
+    "isActive": true,
+    "seoTitle": "Slim Fit Jeans for Men",
+    "seoDescription": "Stylish and comfortable slim-fit jeans for casual wear.",
+    "createdAt": "2024-11-03T10:00:00Z",
+    "updatedAt": "2024-11-07T12:00:00Z",
+    "createdBy": {
+      "_id": "userId5",
+      "name": "Admin User",
+      "email": "admin2@example.com"
+    },
+    "updatedBy": {
+      "_id": "userId6",
+      "name": "Admin User",
+      "email": "admin3@example.com"
+    },
+    "variants": [
+      {
+        "_id": "variantId4",
+        "variantName": "Size",
+        "variantValue": "L",
+        "sku": "SKU32345",
+        "price": 35,
+        "discountPrice": 30,
+        "weight": 0.4,
+        "dimensions": { "length": 12, "width": 8, "height": 1 },
+        "images": ["large_jeans.jpg"],
+        "isActive": true,
+        "quantity": 40,
+        "soldCount": 15,
+        "isAvailable": true,
+        "originalPrice": 35,
+        "discountPercentage": 15,
+        "saleStartDate": "2024-11-03T00:00:00Z",
+        "saleEndDate": "2024-11-30T23:59:59Z",
+        "attributes": [
+          {
+            "attribute": {
+              "_id": "attributeId4",
+              "name": "Size",
+              "values": ["M", "L", "XL"]
+            },
+            "value": "L"
+          }
+        ],
+        "createdAt": "2024-11-03T10:00:00Z",
+        "updatedAt": "2024-11-07T12:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "productId4",
+    "name": "Backpack",
+    "description": "Durable and spacious travel backpack",
+    "category": {
+      "_id": "categoryId3",
+      "name": "Accessories"
+    },
+    "brand": "TravelGear",
+    "tags": ["backpack", "travel", "accessory"],
+    "images": ["backpack1.jpg", "backpack2.jpg"],
+    "price": 50,
+    "discountPrice": 45,
+    "isFeatured": false,
+    "isActive": true,
+    "seoTitle": "Durable Travel Backpack",
+    "seoDescription": "Get the best travel backpack with ample space and durability.",
+    "createdAt": "2024-11-04T10:00:00Z",
+    "updatedAt": "2024-11-08T12:00:00Z",
+    "createdBy": {
+      "_id": "userId7",
+      "name": "Manager User",
+      "email": "manager3@example.com"
+    },
+    "updatedBy": {
+      "_id": "userId8",
+      "name": "Manager User",
+      "email": "manager4@example.com"
+    },
+    "variants": [
+      {
+        "_id": "variantId5",
+        "variantName": "Color",
+        "variantValue": "Grey",
+        "sku": "SKU42345",
+        "price": 50,
+        "discountPrice": 45,
+        "weight": 1.0,
+        "dimensions": { "length": 15, "width": 10, "height": 5 },
+        "images": ["grey_backpack.jpg"],
+        "isActive": true,
+        "quantity": 20,
+        "soldCount": 7,
+        "isAvailable": true,
+        "originalPrice": 50,
+        "discountPercentage": 10,
+        "saleStartDate": "2024-11-04T00:00:00Z",
+        "saleEndDate": "2024-11-25T23:59:59Z",
+        "attributes": [
+          {
+            "attribute": {
+              "_id": "attributeId5",
+              "name": "Color",
+              "values": ["Grey", "Black", "Blue"]
+            },
+            "value": "Grey"
+          }
+        ],
+        "createdAt": "2024-11-04T10:00:00Z",
+        "updatedAt": "2024-11-08T12:00:00Z"
+      }
+    ]
+  },
+  {
+    "_id": "productId5",
+    "name": "Smartwatch",
+    "description": "Advanced smartwatch with fitness tracking features",
+    "category": {
+      "_id": "categoryId4",
+      "name": "Electronics"
+    },
+    "brand": "TechBrand",
+    "tags": ["smartwatch", "fitness", "electronics"],
+    "images": ["smartwatch1.jpg", "smartwatch2.jpg"],
+    "price": 150,
+    "discountPrice": 130,
+    "isFeatured": true,
+    "isActive": true,
+    "seoTitle": "Best Smartwatch for Fitness",
+    "seoDescription": "Track your fitness with the best smartwatch available.",
+    "createdAt": "2024-11-05T10:00:00Z",
+    "updatedAt": "2024-11-09T12:00:00Z",
+    "createdBy": {
+      "_id": "userId9",
+      "name": "Tech User",
+      "email": "techuser@example.com"
+    },
+    "updatedBy": {
+      "_id": "userId10",
+      "name": "Tech User",
+      "email": "techuser2@example.com"
+    },
+    "variants": [
+      {
+        "_id": "variantId6",
+        "variantName": "Color",
+        "variantValue": "Black",
+        "sku": "SKU52345",
+        "price": 150,
+        "discountPrice": 130,
+        "weight": 0.3,
+        "dimensions": { "length": 4, "width": 4, "height": 0.8 },
+        "images": ["black_smartwatch.jpg"],
+        "isActive": true,
+        "quantity": 100,
+        "soldCount": 50,
+        "isAvailable": true,
+        "originalPrice": 150,
+        "discountPercentage": 13,
+        "saleStartDate": "2024-11-05T00:00:00Z",
+        "saleEndDate": "2024-11-30T23:59:59Z",
+        "attributes": [
+          {
+            "attribute": {
+              "_id": "attributeId6",
+              "name": "Color",
+              "values": ["Black", "Silver", "Gold"]
+            },
+            "value": "Black"
+          }
+        ],
+        "createdAt": "2024-11-05T10:00:00Z",
+        "updatedAt": "2024-11-09T12:00:00Z"
+      }
+    ]
+  }
+]
